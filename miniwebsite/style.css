@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box; 
+}
+body{
+    background-color: #F8F1E7;
+    margin: 0px;
+    padding: 0px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #2D2D2D;
+}
+#name{
+    padding-left: 50px;
+    padding-top: 20px;
+}
+header{
+    background-color: #E26A2C;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+#navigation{
+    text-align: end;    
+    padding-top: 2.68rem;
+    padding-bottom: 2.68rem;
+    padding-right: 2.68rem;
+    padding-left: 50px;
+}
+main {
+    overflow:auto;
+}
+h3{
+    width: 300px;
+    height: 50px;
+    /*padding-top: 50px;*/
+    /*padding-bottom: 50px;*/
+    color: #682808;
+}
+a{
+    padding-left: 10px;
+    color: #5A3E36;
+}
+i{
+    padding-left: 10px;
+    color: #5A3E36;
+}
+
+#splash{
+    align-items:left;
+    height: 500px;
+    padding-left: 50px;
+    padding-bottom: 100px;
+    padding-top: 100px;
+    background-image: url(home_page/splash.jpg);
+    background-size:cover;
+    background-position: center center;
+}
+footer{
+    background-color: #E26A2C;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 1.1rem;
+    text-align: center;
+}
+.button{
+    background-color: #faebd7;
+    width: 130px;
+    height: 50px;
+    align-self: center;
+    border: none;
+ }
+/* Section*/
+h4{
+    text-align: center;
+}
+.side_nav {
+    background-color: #d4c7b4;
+    float:left;
+    width: 20%;
+    height: 100%;
+
+}
+figcaption{
+    padding-top: 20px;
+}
+ul {
+    list-style-type: none;
+}
+.store_services{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    background-color: #A8C9A5;
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+.store{
+    float:left;
+    /* display: inline-block; */
+    width: 80%;
+
+}
+.store_grid {
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;  
+
+}
+.buy-button{
+    background-color: rgb(214, 207, 207);
+    width: 130px;
+    height: 50px;
+    align-self: center;
+    border: none;
+
+ }
+/*Information*/
+.floating_left{
+    float: left;
+    margin: 30px 30px;
+}
+.floating_right{
+    float: right;
+    margin: 30px 30px;
+
+}
+h2{
+    margin: 0 auto;
+    width: 30%;
+    display:block;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 25px;
+}
+.people{
+    display: grid;
+    text-align: center;  
+}
+
